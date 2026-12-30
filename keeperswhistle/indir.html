@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Keeper's Whistle</title>
+<meta name="description" content="Garden &amp; Match 3 · Nouselia Games">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nouselia Games">
+<meta property="og:title" content="The Keeper's Whistle">
+<meta property="og:description" content="Garden &amp; Match 3 · Nouselia Games">
+<meta property="og:image" content="https://nouselia.github.io/keeperswhistle/davet.jpg">
+<meta property="og:image:width" content="1024"><meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="davet_simge.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e9dfc3;color:#3b2a17;font-family:Georgia,serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.k{background:#fffaf0;border:4px solid #b9783a;border-radius:24px;max-width:420px;width:100%;overflow:hidden;text-align:center;box-shadow:0 10px 30px #3b2a1733}
+.k img.g{display:block;width:100%;height:auto}
+.i{padding:20px 22px 18px}
+h1{font-size:23px;line-height:1.25;margin:0 0 6px}
+p{margin:0;font-size:16px;line-height:1.45;color:#6a5236}
+.b{display:block;margin:18px 0 0;padding:14px;border-radius:16px;background:#4f7a2c;border:3px solid #7a4d22;color:#fff8e6;font-size:20px;font-weight:bold;text-decoration:none}
+.b small{display:block;font-size:14px;font-weight:normal;margin-top:2px}
+.c{margin-top:18px;padding:12px;border:2px dashed #c79a5b;border-radius:16px;background:#f8ecd0}
+.c b{display:block;font-family:Verdana,sans-serif;font-size:25px;letter-spacing:3px;color:#4f7a2c;margin:6px 0 8px}
+.c button{font:inherit;font-size:15px;border:2px solid #b9783a;border-radius:12px;background:#fffaf0;color:#3b2a17;padding:8px 18px}
+.f{margin-top:18px;font-size:13px;color:#7d6748}.f a{color:#7d6748}
+[hidden]{display:none!important}
+</style></head><body><div class="k">
+<img class="g" src="davet.jpg" width="1024" height="500" alt="The Keeper's Whistle">
+<div class="i"><h1 id="h"></h1><p id="p"></p>
+<a class="b" id="ios"><span></span><small></small></a>
+<a class="b" id="and"><span></span></a>
+<div class="c" id="kutu"><p id="n"></p><b id="kod"></b><button id="kopya"></button></div>
+<div class="f">Nouselia Games · <a href="privacy.html" id="giz"></a></div></div></div>
+<script>
+// başlık, açıklama, App Store, (kod da kopyalanır), Google Play, kod açıklaması, kopyala, kopyalandı, gizlilik
+var T={tr:["Ormandaki minikler seni bekliyor","Taşları eşleştir, hayvan dostlarını kurtar, bahçeni yeniden kur. Oyun ücretsiz.","App Store'dan indir","Arkadaş kodu da kopyalanır","Google Play'den indir","Oyunda Profil'e bu kodu yaz:","Kodu kopyala","Kopyalandı","Gizlilik"],
+en:["The little ones in the forest are waiting for you","Match tiles, rescue animal friends and rebuild your garden. Free to play.","Get it on the App Store","Also copies the friend code","Get it on Google Play","Enter this code in your Profile in the game:","Copy code","Copied","Privacy"],
+de:["Die Kleinen im Wald warten auf dich","Kombiniere Steine, rette Tiere und richte deinen Garten her. Kostenlos spielbar.","Im App Store laden","Kopiert auch den Freundescode","Bei Google Play laden","Gib diesen Code im Spiel in deinem Profil ein:","Code kopieren","Kopiert","Datenschutz"],
+fr:["Les petits de la forêt t'attendent","Associe les pièces, sauve des animaux et restaure ton jardin. Jeu gratuit.","Télécharger dans l'App Store","Copie aussi le code ami","Télécharger sur Google Play","Saisis ce code dans ton Profil, dans le jeu :","Copier le code","Copié","Confidentialité"],
+es:["Los pequeños del bosque te esperan","Combina fichas, rescata animales y restaura tu jardín. Juego gratuito.","Descargar en el App Store","También copia el código de amigo","Descargar en Google Play","Escribe este código en tu Perfil, dentro del juego:","Copiar código","Copiado","Privacidad"],
+pt:["Os pequenos da floresta esperam por você","Combine peças, resgate animais e restaure seu jardim. Jogo gratuito.","Baixar na App Store","Também copia o código de amigo","Baixar no Google Play","Digite este código no seu Perfil, dentro do jogo:","Copiar código","Copiado","Privacidade"]};
+var lg=(navigator.language||"en").slice(0,2); if(!T[lg]) lg="en"; var t=T[lg]; document.documentElement.lang=lg;
+function el(i){return document.getElementById(i)}
+var k=(new URLSearchParams(location.search).get("k")||"").toUpperCase().replace(/[^A-Z0-9-]/g,"").slice(0,9);
+var q=new URLSearchParams(location.search), u=(q.get("u")||"site").replace(/[^a-z0-9_]/gi,"").slice(0,20), c=(q.get("c")||"indir").replace(/[^a-z0-9_]/gi,"").slice(0,30); k="";
+var ios=el("ios"), and=el("and"), ua=navigator.userAgent, isA=/Android/.test(ua), isI=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&"ontouchend" in document);
+el("h").textContent=t[0]; el("p").textContent=t[1]; ios.children[0].textContent=t[2]; ios.children[1].textContent=t[3]; and.children[0].textContent=t[4]; el("n").textContent=t[5]; el("kod").textContent=k; el("kopya").textContent=t[6]; el("giz").textContent=t[8];
+ios.href="https://apps.apple.com/app/id6840163662";
+and.href="https://play.google.com/store/apps/details?id=com.nouselia.keeperswhistle"+"&referrer="+encodeURIComponent("utm_source="+u+"&utm_medium=sayfa&utm_campaign="+c);
+if(isI) and.hidden=true; if(isA) ios.hidden=true; if(!k){ el("kutu").hidden=true; ios.children[1].hidden=true; }
+function kopyala(){ try{ navigator.clipboard.writeText(k).then(function(){ el("kopya").textContent=t[7]; },function(){}); }catch(e){} }
+el("kopya").onclick=kopyala; if(k) ios.onclick=kopyala;   // sayfa hiçbir yere kendiliğinden gitmez
+</script></body></html>
